@@ -1,6 +1,6 @@
 {
   "name": "xcode-common-specs",
-  "version": "2.0.9",
+  "version": "2.0.10",
   "description": "本リポジトリ配下で開発する Swift/Swift-UI プロジェクトに共通する仕様",
   "type": "module",
   "author": "Koutarou ISHIKAWA",
@@ -30,10 +30,11 @@
   ],
   "main": "README.md",
   "scripts": {
-    "lint:docs": "s2j-docs-linter ./README.md ./CHANGELOG.md ./docs/*.md ./docs_mod/**/*.md"
+    "lint:docs": "s2j-docs-linter ./README.md ./CHANGELOG.md ./docs/*.md ./docs_mod/**/*.md",
+    "docs:heading-tags": "python3 scripts/apply-heading-tags.py"
   },
   "devDependencies": {
-    "@s2j/docs-linter": "^1.0.32"
+    "@s2j/docs-linter": "^1.0.38"
   },
   "allowScripts": {
     "@s2j/docs-linter": true

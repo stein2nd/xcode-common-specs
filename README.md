@@ -20,7 +20,7 @@
 * **UI**: SwiftUI (最優先)。Android 展開時は、Jetpack Compose UI
 * **プロジェクト管理**: Xcode (`*.xcodeproj` or SwiftPM)
 * **最低対応 OS**: iOS v16 / iPadOS v16 / macOS v12
-* **依存管理**: macOS / iOS / iPadOS は、[Swift Package Manager (SPM)](https://docs.swift.org/swiftpm/documentation/packagemanagerdocs/)。Kotlin Multiplatform / Jetpack Compose UI は、Gradle。
+* **依存管理**: macOS / iOS/iPadOS は、[Swift Package Manager (SPM)](https://docs.swift.org/swiftpm/documentation/packagemanagerdocs/)。Kotlin Multiplatform / Jetpack Compose UI は、Gradle。
 * **テスト**: Swift Testing + SnapshotTesting
 
 ## 2. 主要な開発ルール
@@ -46,7 +46,7 @@
 
 詳細は、[`docs/SPECS.md`](./docs/SPECS.md) を参照してください。関連する別紙は、次のとおりです。
 
-* [`docs/KMP_PORTABILITY.md`](./docs/KMP_PORTABILITY.md) — iOS / iPadOS の移植層
+* [`docs/KMP_PORTABILITY.md`](./docs/KMP_PORTABILITY.md) — iOS/iPadOS の移植層
 * [`docs/UX_VOCABULARY.md`](./docs/UX_VOCABULARY.md) — 画面・操作・状態の語彙
 * [`docs/UI_VIEWPORT.md`](./docs/UI_VIEWPORT.md) — Viewport Integrity
 * [`docs/TEST_RESULTS.md`](./docs/TEST_RESULTS.md) — テスト結果のひな型

@@ -39,7 +39,7 @@
 │　└─ swift-test.yml  # CI/CD ワークフロー設定 (詳細は `COMMON_SPEC_CICD.md` を参照)
 ├┬─ scripts/  # スクリプト
 │└─ test-local.sh  # ローカル・テスト実行スクリプト (統合版、汎用的)
-├── アプリのエントリーポイント.swift
+├── アプリケーションのエントリーポイント.swift
 ├── Package.swift  # Swift Package 定義 (プロジェクト・ファイル兼用の場合あり)
 ├── project.yml  # XcodeGen 設定ファイル
 ├── プロジェクト名.swift
@@ -120,7 +120,7 @@
 ### 3. プロジェクト作成後の初期調整
 
 * **Navigator に SPEC.md を追加**
-  * Finder から `SPEC.md` をプロジェクトルートへ配置
+  * Finder から `SPEC.md` をプロジェクトルートに配置
   * Xcode の **Project Navigator** にドラッグ & ドロップ
   * 「Add to targets」は **チェックなし** (ビルド不要)
 
@@ -271,8 +271,8 @@
 |--|--|--|
 | `xcshareddata` | ✅ | チーム共有設定 (例: Scheme, WorkspaceSettings) |
 | `xcuserdata` | ❌ | 個々人の環境依存データ (breakpoints、user-specific settings 等) |
-| `*.xcworkspace/contents.xcworkspacedata` | ✅ | ワークスペース構成情報 |
-| `*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | ✅ | 共有ワークスペース設定 |
+| `*.xcworkspace/contents.xcworkspacedata` | ✅ | Workspace 構成情報 |
+| `*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | ✅ | 共有 Workspace 設定 |
 | `build/`、`DerivedData/`、`*.xcarchive` 等 | ❌ | ビルド生成物・成果物 |
 | `.DS_Store`, `*.log`, `*.swp` など | ❌ | OS やエディター由来の一時ファイル |
 | `Pods/`, `Carthage/Build/` (使用する場合) | ❌ | 外部依存のビルド成果物 |
